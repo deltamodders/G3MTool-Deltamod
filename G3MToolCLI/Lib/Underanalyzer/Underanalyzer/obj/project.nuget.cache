@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "38TukD7CJOc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\Underanalyzer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Vicente\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\10.0.1\\microsoft.bcl.asyncinterfaces.10.0.1.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.buffers\\4.6.1\\system.buffers.4.6.1.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.io.pipelines\\10.0.1\\system.io.pipelines.10.0.1.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.memory\\4.6.3\\system.memory.4.6.3.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.1.2\\system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.text.encodings.web\\10.0.1\\system.text.encodings.web.10.0.1.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.text.json\\10.0.1\\system.text.json.10.0.1.nupkg.sha512",
+    "C:\\Users\\Vicente\\.nuget\\packages\\system.threading.tasks.extensions\\4.6.3\\system.threading.tasks.extensions.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\bin\Release\net9.0\Underanalyzer.deps.json
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\bin\Release\net9.0\Underanalyzer.dll
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.csproj.AssemblyReference.cache
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.AssemblyInfoInputs.cache
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.AssemblyInfo.cs
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.csproj.CoreCompileInputs.cache
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.sourcelink.json
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\Underanalyzer.dll
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\refint\Underanalyzer.dll
+C:\Users\Vicente\Desktop\Proyectos Mios\Forks and Codes\Github Repositories\G3MTool\G3MToolCLI\Lib\Underanalyzer\Underanalyzer\obj\Release\net9.0\ref\Underanalyzer.dll

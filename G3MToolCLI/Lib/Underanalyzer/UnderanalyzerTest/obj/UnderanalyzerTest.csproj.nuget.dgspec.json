@@ -1,0 +1,198 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\UnderanalyzerTest\\UnderanalyzerTest.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\UnderanalyzerTest\\UnderanalyzerTest.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\UnderanalyzerTest\\UnderanalyzerTest.csproj",
+        "projectName": "UnderanalyzerTest",
+        "projectPath": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\UnderanalyzerTest\\UnderanalyzerTest.csproj",
+        "packagesPath": "C:\\Users\\Vicente\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\UnderanalyzerTest\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Vicente\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\Underanalyzer.csproj": {
+                "projectPath": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\Underanalyzer.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.NET.Test.Sdk": {
+              "target": "Package",
+              "version": "[18.0.1, )"
+            },
+            "coverlet.collector": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[6.0.4, )"
+            },
+            "xunit": {
+              "target": "Package",
+              "version": "[2.9.3, )"
+            },
+            "xunit.runner.visualstudio": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[3.1.5, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\Underanalyzer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\Underanalyzer.csproj",
+        "projectName": "Underanalyzer",
+        "projectPath": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\Underanalyzer.csproj",
+        "packagesPath": "C:\\Users\\Vicente\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Vicente\\Desktop\\Proyectos Mios\\Forks and Codes\\Github Repositories\\G3MTool\\G3MToolCLI\\Lib\\Underanalyzer\\Underanalyzer\\obj\\",
+        "projectStyle": "PackageReference",
+        "crossTargeting": true,
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Vicente\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0",
+          "netstandard2.1"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          },
+          "netstandard2.1": {
+            "targetAlias": "netstandard2.1",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+        },
+        "netstandard2.1": {
+          "targetAlias": "netstandard2.1",
+          "dependencies": {
+            "System.Text.Json": {
+              "target": "Package",
+              "version": "[10.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "NETStandard.Library": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
